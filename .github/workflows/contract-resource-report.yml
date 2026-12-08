@@ -49,7 +49,7 @@ jobs:
             --output contract-resource-comparison.json
       - name: Upload machine-readable resource reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: contract-resource-report-${{ github.run_id }}
           path: |
